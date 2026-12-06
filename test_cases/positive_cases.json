@@ -1,0 +1,84 @@
+{
+  "version": "1.0",
+  "project": "SWYNEX",
+  "category": "positive",
+  "test_cases": [
+    {
+      "id": "TC-POS-001",
+      "utterance": "Where is my order #12345?",
+      "expected_intent": "order.track_shipment",
+      "expected_entities": {
+        "order_id": "12345"
+      },
+      "category": "positive"
+    },
+    {
+      "id": "TC-POS-002",
+      "utterance": "Has my package shipped yet?",
+      "expected_intent": "order.track_shipment",
+      "expected_entities": {},
+      "category": "positive"
+    },
+    {
+      "id": "TC-POS-003",
+      "utterance": "Track my shipment with tracking number TRK-778899",
+      "expected_intent": "order.track_shipment",
+      "expected_entities": {
+        "tracking_number": "TRK-778899"
+      },
+      "category": "positive"
+    },
+    {
+      "id": "TC-POS-004",
+      "utterance": "Check invoice #INV-908 for me",
+      "expected_intent": "billing.check_invoice",
+      "expected_entities": {
+        "invoice_id": "INV-908"
+      },
+      "category": "positive"
+    },
+    {
+      "id": "TC-POS-005",
+      "utterance": "I need a copy of my bill for last month",
+      "expected_intent": "billing.check_invoice",
+      "expected_entities": {
+        "billing_period": "last month"
+      },
+      "category": "positive"
+    },
+    {
+      "id": "TC-POS-006",
+      "utterance": "I forgot my password and need to log in",
+      "expected_intent": "account.reset_password",
+      "expected_entities": {},
+      "category": "positive"
+    },
+    {
+      "id": "TC-POS-007",
+      "utterance": "How do I reset the password for user@example.com?",
+      "expected_intent": "account.reset_password",
+      "expected_entities": {
+        "email": "user@example.com"
+      },
+      "category": "positive"
+    },
+    {
+      "id": "TC-POS-008",
+      "utterance": "Connect me to a human agent for ticket #TCK-402",
+      "expected_intent": "support.escalate_agent",
+      "expected_entities": {
+        "ticket_id": "TCK-402"
+      },
+      "category": "positive"
+    },
+    {
+      "id": "TC-POS-009",
+      "utterance": "I want to speak with support about a billing issue",
+      "expected_intent": "support.escalate_agent",
+      "expected_entities": {
+        "reason": "billing issue"
+      },
+      "category": "positive"
+    }
+  ]
+}
