@@ -1,0 +1,1 @@
+# SWYNEX-Define-support-intents-and-test-cases
